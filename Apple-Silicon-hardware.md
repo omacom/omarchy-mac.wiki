@@ -153,7 +153,7 @@ GPU inference is supported across the M1 and M2 families, including Pro, Max, an
 
 The collector gathers your Mac's configuration and asks which features work. Include the monitors, docks, and other accessories you use. Your results help us fill in missing entries and correct this table.
 
-PR #464 is open. Use its branch instructions until it is merged. Review the archive before uploading; nothing is sent unless you choose to submit it.
+PR #464 is open. Use the [PR branch instructions](https://github.com/joshuaswarren/omarchy-mac/blob/e2e-collector/docs/e2e-collector.md#volunteer-flow) until it is merged. Review the archive before uploading; nothing is sent unless you choose to submit it.
 
 <details>
 <summary><strong>Technical reference: model identifiers, boards, and chips</strong></summary>
