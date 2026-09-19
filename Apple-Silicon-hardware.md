@@ -97,7 +97,7 @@
 | Model | Chip | Omarchy | What to know |
 | :--- | :--- | :--- | :--- |
 | Mac Pro, 2023; tower and rack | M2 Ultra | ⚪ Unknown | Installer support needs work. |
-| MacBook Neo, 2026 | A18 Pro | 🔴 Not supported | No current Omarchy installer. |
+| MacBook Neo, 2026 | A18 Pro | 🔵 In development | Not ready for a regular install. |
 
 ## Newly announced Macs
 
